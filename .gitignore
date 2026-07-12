@@ -114,6 +114,7 @@ __pycache__/
 *.bak
 *.backup
 *.tmp
+*.zip
 
 # IDE - VSCode
 .vscode/
